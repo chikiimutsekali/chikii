@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodatakuu 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#ffd6ec,#ffc0e8,#ffe4f3,#ffd1f1);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+overflow-x:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* HATI BERJALAN */
+.heart{
+position:fixed;
+font-size:30px;
+animation:fall linear infinite;
+z-index:-1;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(120vh);
+opacity:0;
+}
+}
+
+.container{
+max-width:950px;
+margin:30px auto;
+padding:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.75);
+backdrop-filter:blur(15px);
+border-radius:30px;
+padding:30px;
+box-shadow:0 8px 30px rgba(255,105,180,.3);
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.photo{
+display:block;
+margin:auto;
+width:220px;
+height:220px;
+object-fit:cover;
+border-radius:50%;
+border:8px solid #ff8cc8;
+box-shadow:0 0 25px pink;
+transition:.5s;
+}
+
+.photo:hover{
+transform:scale(1.08) rotate(5deg);
+}
+
+h1{
+text-align:center;
+color:#ff4da6;
+font-size:45px;
+margin-top:20px;
+}
+
+.subtitle{
+text-align:center;
+color:#777;
+margin-bottom:20px;
+}
+
+.section{
+margin-top:25px;
+}
+
+.section h2{
+background:#ff8cc8;
+color:white;
+padding:10px;
+border-radius:15px;
+text-align:center;
+margin-bottom:15px;
+}
+
+.info{
+background:white;
+padding:12px;
+margin:10px 0;
+border-left:5px solid hotpink;
+border-radius:12px;
+transition:.3s;
+}
+
+.info:hover{
+transform:translateX(8px);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:10px;
+}
+
+.box{
+background:#ffd9ee;
+padding:12px;
+border-radius:20px;
+text-align:center;
+font-weight:600;
+transition:.3s;
+}
+
+.box:hover{
+transform:translateY(-5px);
+}
+
+.sosmed{
+text-align:center;
+margin-top:20px;
+}
+
+.sosmed a{
+display:inline-block;
+margin:8px;
+padding:12px 20px;
+background:#ff69b4;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+}
+
+.sosmed a:hover{
+transform:scale(1.1);
+}
+
+.quote{
+background:#fff0f7;
+padding:20px;
+border-radius:20px;
+text-align:center;
+font-style:italic;
+color:#ff4da6;
+}
+
+.footer{
+text-align:center;
+margin-top:30px;
+font-weight:bold;
+color:#ff4da6;
+}
+</style>
+</head>
+<body>
+
+<div class="heart" style="left:10%;animation-duration:8s;">💗</div>
+<div class="heart" style="left:25%;animation-duration:10s;">🌸</div>
+<div class="heart" style="left:40%;animation-duration:12s;">💖</div>
+<div class="heart" style="left:60%;animation-duration:9s;">🎀</div>
+<div class="heart" style="left:80%;animation-duration:11s;">💗</div>
+
+<div class="container">
+
+<div class="card">
+
+<img src="chikii.jpeg" class="photo">
+
+<h1>🌸 Chiki Imut 🌸</h1>
+<p class="subtitle">Welcome To My Website 💗</p>
+
+<div class="section">
+<h2>📋 Biodata</h2>
+
+<div class="info"><b>Nama Lengkap :</b> Mekitokatochiki 🤍</div>
+<div class="info"><b>Nama Panggilan :</b> Chiki / Chiki Imut</div>
+<div class="info"><b>Sekolah :</b> SMK Negeri 4 Kendal</div>
+<div class="info"><b>Jenis Kelamin :</b> Perempuan</div>
+<div class="info"><b>Agama :</b> Islam</div>
+<div class="info"><b>Alamat :</b> Secret 🔐</div>
+<div class="info"><b>Status :</b> Pelajar</div>
+
+</div>
+
+<div class="section">
+<h2>💕 Tentang Aku</h2>
+
+<div class="info">
+Haiii semuanya 👋🏻💗
+
+Aku Chiki. Aku suka mencoba hal baru, belajar teknologi,
+editing, bermain game, mendengarkan musik dan membuat
+hal-hal kreatif. Aku orang yang ceria, percaya diri,
+dan senang berteman dengan siapa saja 🌸
+</div>
+
+</div>
+
+<div class="section">
+<h2>🎀 Hobi & Minat</h2>
+
+<div class="grid">
+
+<div class="box">🎵 Musik</div>
+<div class="box">📚 Membaca</div>
+<div class="box">🎮 Gaming</div>
+<div class="box">🎬 Anime</div>
+<div class="box">📸 Selfie</div>
+<div class="box">🐈 Kucing</div>
+<div class="box">🎥 Editing</div>
+<div class="box">🎸 Gitar</div>
+<div class="box">💻 Coding</div>
+<div class="box">🌸 Design</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>⭐ Skill</h2>
+
+<div class="info">💻 HTML & CSS Dasar</div>
+<div class="info">🎬 Video Editing</div>
+<div class="info">🎨 Design Sederhana</div>
+<div class="info">📱 Sosial Media</div>
+
+</div>
+
+<div class="section">
+<h2>🌈 Cita-Cita</h2>
+
+<div class="info">
+Menjadi seorang Programmer sukses, membanggakan
+orang tua, memiliki karier yang baik, dan dapat
+membantu banyak orang dengan ilmu yang dimiliki 💗
+</div>
+
+</div>
+
+<div class="section">
+<h2>💌 Quotes Fav</h2>
+
+<div class="quote">
+"Happiness looks gorgeous on you!."
+✨🌸💗
+</div>
+</div>
+
+<div class="section">
+<h2>📱 Sosial Media</h2>
+
+<div class="sosmed">
+
+<a href="https://instagram.com/mekichikii" target="_blank">
+📸 Instagram
+</a>
+
+<a href="https://tiktok.com/@mekitokatochikii" target="_blank">
+🎵 TikTok
+</a>
+
+</div>
+</div>
+
+<div class="footer">
+💖 Terima Kasih Sudah Berkunjung 💖<br>
+<h5>Made with Love by Chiki 🌸</h5>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
